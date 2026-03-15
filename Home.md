@@ -11,11 +11,14 @@ Willkommen! Dieses Wiki dokumentiert mein Homelab-Projekt rund um **OpenMediaVau
 - [[Linux: Benutzer, sudo & SSH|Linux-Benutzer-sudo-&-SSH]]
 
 ## Bausteine
+- [[OMV Installation (Raspberry Pi OS / Debian)|OMV-Installation-(Raspberry-Pi-OS-Debian)]]
 - [[Docker Grundlagen|Docker-Grundlagen]]
+- [[Docker auf OMV (Best Practices)|Docker-auf-OMV-(Best-Practices)]]
 - [[OMV: Storage einrichten|OMV-Storage-einrichten]]
 
 ## Betrieb & Sicherheit
 - [[Backup-Strategie]]
+- [[Troubleshooting-Index]]
 
 ## Vorlagen
 - [[Projekt-Template]]
