@@ -2,15 +2,23 @@
 
 Willkommen! Dieses Wiki dokumentiert mein Homelab-Projekt rund um **OpenMediaVault (OMV) auf einem Raspberry Pi 4B** – inkl. Docker-Services, Netzwerk, Storage, Backup und Betrieb.
 
-## Schnellstart
+## Start hier
+- [[Start / Orientierung|Start-&-Orientierung]]
 - **Neu hier?** → [[Schnellstart (Newbie-Pfad)|Schnellstart-(Newbie-Pfad)]]
+- [[Glossar]]
 
 ## Grundlagen
 - [[Linux: Benutzer, sudo & SSH|Linux-Benutzer-sudo-&-SSH]]
+
+## Bausteine
 - [[Docker Grundlagen|Docker-Grundlagen]]
+- [[OMV: Storage einrichten|OMV-Storage-einrichten]]
 
 ## Betrieb & Sicherheit
-- [[Backup-Strategie|Backup-Strategie]]
+- [[Backup-Strategie]]
+
+## Vorlagen
+- [[Projekt-Template]]
 
 ## Struktur dieses Wikis
 - **Einsteigerfreundlich**: Schritt-für-Schritt, mit kurzen Erklärungen.
