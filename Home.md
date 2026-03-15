@@ -18,6 +18,7 @@ Willkommen! Dieses Wiki dokumentiert mein Homelab-Projekt rund um **OpenMediaVau
 
 ## Betrieb & Sicherheit
 - [[Backup-Strategie]]
+- [[Raspberry Pi Image erstellen & schrumpfen (Backup)|Raspberry-Pi-Image-erstellen-und-schrumpfen]]
 - [[Troubleshooting-Index]]
 
 ## Vorlagen
