@@ -23,6 +23,21 @@ Willkommen! Dieses Wiki dokumentiert mein Homelab-Projekt rund um **OpenMediaVau
 
 ## Projekte / Services
 - [JDownloader in Docker auf OMV – Download-Ordner-Rechte](JDownloader-in-Docker-auf-OMV---Download-Ordner-Rechte)
+- [[Pi-hole Installation auf OMV (Compose)|Pi-hole-Installation-auf-OMV-(Compose)]]
+- [[Pi-hole + Unbound + FRITZ!Box Integration|Pi-hole-Unbound-FRITZBox-Integration]]
+- [[Pi-hole + Unbound Backup auf OMV|Pi-hole-Unbound-Backup-auf-OMV]]
+
+## Troubleshooting (häufig)
+- [[SSH Login Fehler Raspberry Pi|SSH-Login-Fehler-Raspberry-Pi]]
+- [[OMV Webinterface nicht erreichbar|OMV-Webinterface-nicht-erreichbar-(Nginx-PHP-FPM)]]
+- [[OMV Software Failure Fix|OMV-Software-Failure-Fix]]
+- [[Mount löschen in OMV (sauber)|Mount-löschen-in-OMV-(sauber)]]
+
+## Hardware / Storage
+- [[Raspberry Pi 4B NAS Setup (OMV 8 + USB-SATA)|Raspberry-Pi-4B-NAS-Setup-(OMV-8-USB-SATA)]]
+- [[Raspberry Pi NAS optimieren (Strom/Lautstärke/SMART/Spindown)|Raspberry-Pi-NAS-optimieren-(Strom-Lautstärke-SMART-Spindown)]]
+- [[RSHTECH Dockingstation: UAS & Stabilität|RSHTECH-Dockingstation-UAS-und-Stabilität]]
+- [[SMR/CMR Check (FireCuda, HD2510)|SMR-CMR-Check-(FireCuda-HD2510)]]
 
 ## Vorlagen
 - [[Projekt-Template]]
