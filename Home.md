@@ -21,6 +21,9 @@ Willkommen! Dieses Wiki dokumentiert mein Homelab-Projekt rund um **OpenMediaVau
 - [[Raspberry Pi Image erstellen & schrumpfen (Backup)|Raspberry-Pi-Image-erstellen-und-schrumpfen]]
 - [[Troubleshooting-Index]]
 
+## Projekte / Services
+- [JDownloader in Docker auf OMV – Download-Ordner-Rechte](JDownloader-in-Docker-auf-OMV---Download-Ordner-Rechte)
+
 ## Vorlagen
 - [[Projekt-Template]]
 
