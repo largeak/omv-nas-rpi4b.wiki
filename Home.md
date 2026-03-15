@@ -20,6 +20,12 @@ Willkommen! Dieses Wiki dokumentiert mein Homelab-Projekt rund um **OpenMediaVau
 ## Vorlagen
 - [[Projekt-Template]]
 
+## Nachschlagewerk
+- [[Nachschlagewerk (nützliche Commands & Pfade)|Nachschlagewerk-(nützliche-Commands-&-Pfade)]]
+
+## Meta / Workflow
+- [[Wiki-Workflow (ChatGPT-Export → GitHub Wiki)|Wiki-Workflow-(ChatGPT-Export-zu-GitHub-Wiki)]]
+
 ## Struktur dieses Wikis
 - **Einsteigerfreundlich**: Schritt-für-Schritt, mit kurzen Erklärungen.
 - **Fortgeschritten**: Am Ende vieler Seiten gibt es Abschnitte wie „Fortgeschritten“, „Troubleshooting“, „Referenz“.
